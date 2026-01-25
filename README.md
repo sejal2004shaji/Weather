@@ -60,7 +60,4 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sejal2004shaji&layout=compact" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sejal2004shaji&hide_border=true" />
-</p>
 
