@@ -61,5 +61,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sejal2004shaji" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=sejal2004shaji&theme=default&hide_border=true" />
 </p>
+
