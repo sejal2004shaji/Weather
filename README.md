@@ -54,13 +54,13 @@
 
 <hr/>
 
-<h3 align="left">📊 GitHub Stats</h3>
+<h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sejal2004shaji&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sejal2004shaji&layout=compact" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sejal2004shaji&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=sejal2004shaji&hide_border=true" />
 </p>
 
