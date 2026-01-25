@@ -1,0 +1,108 @@
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(to right, #00c6ff, #0072ff);
+      color: #fff;
+      transition: background 0.5s;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    .input-container {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    input[type="text"] {
+      padding: 12px 15px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      width: 250px;
+      transition: transform 0.2s, box-shadow 0.3s;
+    }
+
+    input[type="text"]:focus {
+      outline: none;
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(255,255,255,0.6);
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      background-color: #ff7e5f;
+      color: #fff;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+    }
+
+    button:hover {
+      background-color: #feb47b;
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(255,255,255,0.5);
+    }
+
+    /* Weather Card Hidden Initially */
+    #weatherResult {
+      display: none; /* Hidden at first */
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 30px 40px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+      max-width: 350px;
+      transition: transform 0.3s, background 0.3s, opacity 0.5s;
+      opacity: 0;
+    }
+
+    #weatherResult.show {
+      display: block;
+      opacity: 1;
+    }
+
+    #weatherResult strong {
+      font-size: 1.5rem;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    #weatherResult p {
+      margin: 5px 0;
+      font-size: 1.1rem;
+    }
+
+    .emoji {
+      font-size: 2rem;
+      display: block;
+      margin: 10px 0;
+      transition: transform 0.3s;
+    }
+
+    #weatherResult:hover .emoji {
+      transform: scale(1.3) rotate(10deg);
+    }
+
+    @media(max-width: 500px) {
+      input[type="text"] {
+        width: 150px;
+      }
+      #weatherResult {
+        padding: 20px;
+      }
+    }
+ 
